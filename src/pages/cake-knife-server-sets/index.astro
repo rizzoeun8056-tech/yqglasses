@@ -50,16 +50,17 @@ const products = [
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={socialImage} />
-    <meta property="og:image:alt" content="Cake knife and server with amber-filled handles" />
-    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={socialImage} />
     <link rel="canonical" href={canonical} />
-    <meta name="twitter:image:alt" content="Cake knife and server with amber-filled handles" />
     <link rel="preload" as="image" href="/images/cake-knife-sets/amber-handle-set.webp" />
-    <BrandAssets />
+    <BrandAssets
+      shareImage={socialImage}
+      shareImageType="image/webp"
+      shareImageWidth={600}
+      shareImageHeight={600}
+      shareImageAlt="Cake knife and server with amber-filled handles"
+    />
     <title>{title}</title>
   </head>
   <body>
