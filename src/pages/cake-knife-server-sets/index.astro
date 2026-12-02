@@ -7,11 +7,34 @@ import BrandAssets from '../../components/BrandAssets.astro';
 import { site } from '../../data/site';
 
 const title = 'Custom Cake Knife and Server Sets | YQ GLASSES';
-const description = 'Explore custom cake knife and server sets with engraving, decorative handles and gift packaging. Compare styles and plan your wholesale order.';
+const description = 'Choose cake knife and server sets for weddings, gifts and retail. Explore decorative handles, engraving and packaging for your order.';
 const keywords = 'custom cake knife and server sets, wedding cake knife and server set, wholesale cake serving sets, engraved cake knife set, cake knife gift packaging';
 const canonical = new URL('/cake-knife-server-sets/', Astro.site).href;
-const socialImage = new URL('/images/cake-knife-sets/rose-pair.webp', Astro.site).href;
-const inquiryHref = `${site.inquiryUrl}?${new URLSearchParams({ product: 'Cake Knife & Server Sets', order_type: 'custom', design: 'Rose handles' }).toString()}`;
+const socialImage = new URL('/images/cake-knife-sets/amber-handle-set.webp', Astro.site).href;
+const inquiryHref = `${site.inquiryUrl}?${new URLSearchParams({ product: 'Cake Knife & Server Sets', order_type: 'custom', design: 'Filled handles' }).toString()}`;
+const products = [
+  {
+    id: 'filled', name: 'Filled handles',
+    description: 'Transparent handles reveal the decorative fill inside, with silver-tone fittings at each end.',
+    image: 'silver-filled-set', alt: 'Silver-filled cake knife and server on a plate',
+    detail: 'silver-handle-detail', detailAlt: 'Close-up of a silver-filled transparent handle',
+    tags: ['Clear handles', 'Decorative fill'],
+  },
+  {
+    id: 'studded', name: 'Studded handles',
+    description: 'Rows of small accents give the handles a textured finish that catches the light.',
+    image: 'gold-studded-set', alt: 'Cake knife and server with gold studded handles',
+    detail: 'gold-studded-set', detailAlt: 'Cake knife and server with gold studded handles',
+    tags: ['Surface-set accents', 'Gold-tone details'],
+  },
+  {
+    id: 'metal', name: 'Classic metal handles',
+    description: 'A simple silver-tone design with a small decorative detail where the handle meets the blade.',
+    image: 'silver-handle-set', alt: 'Silver-handled cake knife and server on a plate',
+    detail: 'silver-handle-set', detailAlt: 'Silver-handled cake knife and server on a plate',
+    tags: ['Silver-tone finish', 'Metal handles'],
+  },
+];
 ---
 
 <!doctype html>
@@ -28,13 +51,14 @@ const inquiryHref = `${site.inquiryUrl}?${new URLSearchParams({ product: 'Cake K
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={socialImage} />
-    <meta property="og:image:alt" content="Gold-tone cake knife and server with rose-shaped handles" />
+    <meta property="og:image:alt" content="Cake knife and server with amber-filled handles" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={socialImage} />
     <link rel="canonical" href={canonical} />
-    <link rel="preload" as="image" href="/images/cake-knife-sets/rose-pair.webp" />
+    <meta name="twitter:image:alt" content="Cake knife and server with amber-filled handles" />
+    <link rel="preload" as="image" href="/images/cake-knife-sets/amber-handle-set.webp" />
     <BrandAssets />
     <title>{title}</title>
   </head>
@@ -47,105 +71,112 @@ const inquiryHref = `${site.inquiryUrl}?${new URLSearchParams({ product: 'Cake K
     <section class="yq-wrap yq-hero" aria-labelledby="yq-title">
       <div>
         
-        <h1 id="yq-title">Custom cake knife<br>&amp; server sets.<em>Made personal.</em></h1>
-        <p>Matching knife and server sets for weddings, gifts and retail collections. Choose your style, add engraving and finish with packaging made for your project.</p>
-        <ul class="yq-tags yq-hero-tags" aria-label="Product highlights"><li>2-piece sets</li><li>Stock &amp; custom orders</li><li>Personalized engraving</li></ul>
-        <a class="yq-primary" href="#quote">Request a Custom Quote <span class="yq-arrow" aria-hidden="true">↗</span></a>
+        <h1 id="yq-title">Custom cake knife<br><em>&amp; server sets</em></h1>
+        <p>Choose a matching knife and server for a wedding, a gift or your next retail collection. Start with a handle style, then tell us what you’d like to engrave and how you’d like it packaged.</p>
+        <ul class="yq-tags yq-hero-tags" aria-label="Product highlights"><li>Knife &amp; server pairs</li><li>Stock &amp; custom orders</li><li>Names, dates &amp; logos</li></ul>
+        <a class="yq-primary" href="#quote">Request a Quote</a>
       </div>
       <figure>
-        <div class="yq-hero-photo"><img id="yq-hero-image" src="/images/cake-knife-sets/rose-pair.webp" alt="Gold-tone cake knife and server with sculptural rose and leaf handles" width="600" height="600" fetchpriority="high"></div>
+        <div class="yq-hero-photo"><img id="yq-hero-image" src="/images/cake-knife-sets/amber-handle-set.webp" alt="Cake knife and server with amber-filled handles" width="600" height="600" fetchpriority="high"></div>
         
       </figure>
     </section>
 
     <section class="yq-section" id="collection" aria-labelledby="yq-collection-title">
       <div class="yq-wrap">
-        <div class="yq-section-head"><div><h2 id="yq-collection-title">A style for<br><em>your celebration.</em></h2></div></div>
+        <div class="yq-section-head"><div><h2 id="yq-collection-title">Choose a handle<br><em>style you like.</em></h2></div><p>Browse a few of our handle designs. If you have another look in mind, send us a reference photo.</p></div>
         <div class="yq-collection-grid">
-          <article class="yq-product" data-style="faceted"><div class="yq-product-photo"><img src="/images/cake-knife-sets/faceted-pair.webp" alt="Silver-tone cake knife and server with clear faceted handle ends" width="600" height="600" loading="lazy"></div><h3>Faceted handles</h3><p>A light-catching look for understated table settings.</p><ul class="yq-tags"><li>Clear handles</li><li>Faceted ends</li></ul><button class="yq-text-link" type="button" data-select-style="faceted">Explore this style <span aria-hidden="true">↗</span></button></article>
-          <article class="yq-product" data-style="decorated"><div class="yq-product-photo"><img src="/images/cake-knife-sets/studded-pair.webp" alt="Cake knife and server with hand-decorated sparkling silver-colored handles" width="600" height="600" loading="lazy"></div><h3>Hand-decorated handles</h3><p>Sparkling handle details for weddings and gift collections.</p><ul class="yq-tags"><li>Stainless steel</li><li>Studded detail</li></ul><button class="yq-text-link" type="button" data-select-style="decorated">Explore this style <span aria-hidden="true">↗</span></button></article>
-          <article class="yq-product" data-style="rose"><div class="yq-product-photo"><img src="/images/cake-knife-sets/rose-pair.webp" alt="Gold-tone cake knife and server with rose-shaped metal handles" width="600" height="600" loading="lazy"></div><h3>Rose handles</h3><p>Sculptural roses and leaves for a romantic presentation.</p><ul class="yq-tags"><li>Zinc alloy design</li><li>Gold electroplating</li></ul><button class="yq-text-link" type="button" data-select-style="rose">Explore this style <span aria-hidden="true">↗</span></button></article>
+          {products.map((product) => (
+            <article class="yq-product" data-style={product.id} data-style-name={product.name} data-detail-src={`/images/cake-knife-sets/${product.detail}.webp`} data-detail-alt={product.detailAlt}>
+              <div class="yq-product-photo"><img src={`/images/cake-knife-sets/${product.image}.webp`} alt={product.alt} width="600" height="600" loading="lazy"></div>
+              <h3>{product.name}</h3><p>{product.description}</p>
+              <ul class="yq-tags">{product.tags.map((tag) => <li>{tag}</li>)}</ul>
+              <button class="yq-text-link" type="button" data-select-style={product.id} aria-pressed={product.id === 'filled'}>Customize this style</button>
+            </article>
+          ))}
         </div>
         <dl class="yq-spec-strip"><div><dt>Set contents</dt><dd>1 cake knife + 1 cake server</dd></div><div><dt>Metal options</dt><dd>Stainless steel · Zinc alloy</dd></div><div><dt>Handle options</dt><dd>Acrylic · Hollow acrylic · Metal</dd></div></dl>
-        <p class="yq-small-note">Materials, dimensions and available combinations are confirmed for your selected design.</p>
+        <p class="yq-small-note">We’ll confirm the materials and dimensions for the design you choose.</p>
       </div>
     </section>
 
     <section class="yq-section yq-occasions" id="occasions" aria-labelledby="yq-occasions-title">
       <div class="yq-wrap">
-        <div class="yq-section-head"><div><h2 id="yq-occasions-title">Moments worth<br><em>celebrating.</em></h2></div></div>
-        <figure><div class="yq-scene-photo"><img src="/images/cake-knife-sets/wedding-scene-silver-studded.webp" alt="Wedding styling concept with an ivory cake, champagne glasses and a silver cake knife and server with sparkling studded handles" width="1280" height="667" loading="lazy"></div></figure>
+        <div class="yq-section-head"><div><h2 id="yq-occasions-title">For celebrations<br><em>and thoughtful gifts.</em></h2></div></div>
+        <div class="yq-occasions-layout">
+        <figure><div class="yq-scene-photo"><img src="/images/cake-knife-sets/gold-set-plate.webp" alt="Gold-filled cake knife and server beside yellow tulips" width="600" height="600" loading="lazy"></div></figure>
         <div class="yq-occasion-grid">
-          <article class="yq-occasion"><h3>Weddings</h3><p>Names, dates and a coordinated cake table.</p></article>
-          <article class="yq-occasion"><h3>Anniversaries</h3><p>A meaningful date or personal message.</p></article>
-          <article class="yq-occasion"><h3>Personal gifts</h3><p>A matching set in a gift box.</p></article>
-          <article class="yq-occasion"><h3>Retail collections</h3><p>Your style, branding and packaging direction.</p></article>
+          <article class="yq-occasion"><h3>Weddings</h3><p>Add the couple’s names and wedding date to a set they can keep.</p></article>
+          <article class="yq-occasion"><h3>Anniversaries</h3><p>Mark a special date with a short message or dedication.</p></article>
+          <article class="yq-occasion"><h3>Personal gifts</h3><p>Pair your chosen design with a gift box and personal wording.</p></article>
+          <article class="yq-occasion"><h3>Retail collections</h3><p>Bring together the product style, logo and packaging for your range.</p></article>
+        </div>
         </div>
       </div>
     </section>
 
     <section class="yq-section" id="craft" aria-labelledby="yq-craft-title">
       <div class="yq-wrap yq-split">
-        <figure class="yq-detail-photo"><img src="/images/cake-knife-sets/studded-detail.webp" alt="Close-up of hand-decorated sparkling cake knife and server handles" width="600" height="600" loading="lazy"></figure>
-        <div class="yq-split-copy"><h2 id="yq-craft-title">Texture.<br><em>Sparkle. Character.</em></h2><p>Studded handles give this stainless steel set a distinctive finish, with coordinated details across the knife and server.</p><ul class="yq-feature-points"><li>Decorative handle patterns</li><li>Matching knife and server styling</li><li>Grip, finish and assembly reviewed with your sample</li></ul><p class="yq-small-note">Decorative materials and care instructions vary by design.</p></div>
+        <figure class="yq-detail-photo"><img src="/images/cake-knife-sets/silver-handle-detail.webp" alt="Close-up of a silver-filled transparent handle" width="600" height="600" loading="lazy"></figure>
+        <div class="yq-split-copy"><h2 id="yq-craft-title">A closer look<br><em>at the handles.</em></h2><p>Surface-set accents and transparent handles with decorative fill create two different looks. Choose the detail you prefer, then check the feel and finish on a sample.</p><ul class="yq-feature-points"><li>Handle shape and balance</li><li>Decorative details and metal fittings</li><li>Assembly, edges and overall finish</li></ul><p class="yq-small-note">Ask us about the decoration and care instructions for your chosen design.</p></div>
       </div>
     </section>
 
     <section class="yq-section yq-custom-section" id="customization" aria-labelledby="yq-custom-title">
       <div class="yq-wrap">
-        <div class="yq-section-head"><div><h2 id="yq-custom-title">Choose the details.<br><em>Make it yours.</em></h2></div></div>
+        <div class="yq-section-head"><div><h2 id="yq-custom-title">Tell us what<br><em>you’d like to change.</em></h2></div><p>Start with an existing style or share a design reference. We’ll help you work through the handles, finish, engraving and box.</p></div>
         <div class="yq-custom-grid">
           <div class="yq-custom-tabs" role="tablist" aria-label="Customization options" aria-orientation="vertical">
-            <button class="yq-custom-tab" id="yq-tab-handles" type="button" role="tab" aria-selected="true" aria-controls="yq-custom-panel" data-custom="handles"><span><strong>Handles &amp; decoration</strong><span class="yq-tab-copy">Materials, shapes and decorative details.</span></span><span class="yq-arrow" aria-hidden="true">↗</span></button>
-            <button class="yq-custom-tab" id="yq-tab-finishes" type="button" role="tab" aria-selected="false" tabindex="-1" aria-controls="yq-custom-panel" data-custom="finishes"><span><strong>Metal finishes</strong><span class="yq-tab-copy">Color and surface treatment to suit your design.</span></span><span class="yq-arrow" aria-hidden="true">↗</span></button>
-            <button class="yq-custom-tab" id="yq-tab-engraving" type="button" role="tab" aria-selected="false" tabindex="-1" aria-controls="yq-custom-panel" data-custom="engraving"><span><strong>Personalized engraving</strong><span class="yq-tab-copy">Names, dates, messages or a brand logo.</span></span><span class="yq-arrow" aria-hidden="true">↗</span></button>
-            <button class="yq-custom-tab" id="yq-tab-packaging" type="button" role="tab" aria-selected="false" tabindex="-1" aria-controls="yq-custom-panel" data-custom="packaging"><span><strong>Packaging to match</strong><span class="yq-tab-copy">Gift or standard boxes with your design.</span></span><span class="yq-arrow" aria-hidden="true">↗</span></button>
+            <button class="yq-custom-tab" id="yq-tab-handles" type="button" role="tab" aria-selected="true" aria-controls="yq-custom-panel" data-custom="handles"><span><strong>Handles &amp; decoration</strong><span class="yq-tab-copy">Choose a shape, material and decorative detail.</span></span></button>
+            <button class="yq-custom-tab" id="yq-tab-finishes" type="button" role="tab" aria-selected="false" tabindex="-1" aria-controls="yq-custom-panel" data-custom="finishes"><span><strong>Metal finishes</strong><span class="yq-tab-copy">Discuss the color and sheen of the metal parts.</span></span></button>
+            <button class="yq-custom-tab" id="yq-tab-engraving" type="button" role="tab" aria-selected="false" tabindex="-1" aria-controls="yq-custom-panel" data-custom="engraving"><span><strong>Personalized engraving</strong><span class="yq-tab-copy">Add names, a date, a message or your logo.</span></span></button>
+            <button class="yq-custom-tab" id="yq-tab-packaging" type="button" role="tab" aria-selected="false" tabindex="-1" aria-controls="yq-custom-panel" data-custom="packaging"><span><strong>Gift &amp; retail boxes</strong><span class="yq-tab-copy">Choose a box and add your artwork or wording.</span></span></button>
           </div>
           <div class="yq-custom-visual" id="yq-custom-panel" role="tabpanel" aria-labelledby="yq-tab-handles">
-            <img id="yq-custom-image" src="/images/cake-knife-sets/rose-pair.webp" alt="Selected rose-handle cake knife and server design" width="600" height="600" loading="lazy">
-            <div class="yq-engraving-example" id="yq-engraving-sample" hidden><strong>Emma &amp; James</strong><span>14 · 06 · 2027</span></div>
+            <img id="yq-custom-image" src="/images/cake-knife-sets/silver-handle-detail.webp" alt="Close-up of a silver-filled transparent handle" width="600" height="600" loading="lazy">
+            <div class="yq-engraving-example" id="yq-engraving-sample" hidden><span>Example engraving text</span><strong>Emma &amp; James</strong><span>14 · 06 · 2027</span></div>
             
-            <div class="yq-custom-guidance" data-guidance="handles"><h3>Handle options</h3><ul><li>Acrylic, hollow acrylic or metal</li><li>Share a shape or decoration reference</li><li>New shapes may require mold development</li></ul></div>
-            <div class="yq-custom-guidance" data-guidance="finishes" hidden><h3>Finish options</h3><ul><li>Share your preferred color and sheen</li><li>Confirm treatment by component</li><li>Review the finish on a product sample</li></ul></div>
-            <div class="yq-custom-guidance" data-guidance="engraving" hidden><h3>Engraving details</h3><ul><li>Send exact text or logo artwork</li><li>Choose the position and approximate size</li><li>Confirm layout and sample effect</li></ul></div>
-            <div class="yq-custom-guidance" data-guidance="packaging" hidden><h3>Packaging options</h3><ul><li>Gift boxes or standard boxes</li><li>Custom shape, design and wording</li><li>Confirm box fit, materials and artwork</li></ul></div>
+            <div class="yq-custom-guidance" data-guidance="handles"><h3>Your preferred handle</h3><ul><li>Acrylic, hollow acrylic or metal options</li><li>Send a photo or sketch of the shape and decoration you like</li><li>We’ll let you know if a new shape needs a mold</li></ul></div>
+            <div class="yq-custom-guidance" data-guidance="finishes" hidden><h3>Color and finish</h3><p>This set shows gold-tone fittings with silver-colored blades. Tell us which parts you’d like to change, and we’ll confirm a suitable finish for the design.</p></div>
+            <div class="yq-custom-guidance" data-guidance="engraving" hidden><h3>What would you like to engrave?</h3><ul><li>Send the exact wording or your logo artwork</li><li>Tell us where you’d like it placed and roughly how large</li><li>We’ll confirm the layout and sample before production</li></ul></div>
+            <div class="yq-custom-guidance" data-guidance="packaging" hidden><h3>A box for your set</h3><ul><li>Choose a gift box or a standard box</li><li>Share your preferred shape, artwork and wording</li><li>We’ll check the fit and packing details with you</li></ul></div>
           </div>
         </div>
-        <p class="yq-small-note">Available options, sample requirements and costs are confirmed for your design before production.</p>
+        <p class="yq-small-note">The quote will set out the available options, sample costs and production requirements for your design.</p>
       </div>
     </section>
 
     <section class="yq-section yq-why" id="why-yq" aria-labelledby="yq-why-title">
       <div class="yq-wrap yq-why-layout">
-        <div class="yq-why-intro"><h2 id="yq-why-title">A team behind<br><em>every order.</em></h2></div>
+        <div class="yq-why-intro"><h2 id="yq-why-title">From assembly<br><em>to dispatch.</em></h2><p>Our assembly, inspection, packing and customer service teams work together to prepare your order and keep you updated.</p></div>
         <div class="yq-reason-grid">
-          <article class="yq-reason"><h3>Assembly</h3><p>Your chosen components brought together.</p></article>
-          <article class="yq-reason"><h3>Inspection</h3><p>Products reviewed before packing.</p></article>
-          <article class="yq-reason"><h3>Packing</h3><p>Sets prepared in the agreed boxes.</p></article>
-          <article class="yq-reason"><h3>Order updates</h3><p>Progress updates through each stage.</p></article>
+          <article class="yq-reason"><h3>Assembly</h3><p>We put together the components agreed for your set.</p></article>
+          <article class="yq-reason"><h3>Inspection</h3><p>We check the assembled sets before they are packed.</p></article>
+          <article class="yq-reason"><h3>Packing</h3><p>We prepare the sets in the boxes confirmed with you.</p></article>
+          <article class="yq-reason"><h3>Order updates</h3><p>We keep you informed as the order moves toward dispatch.</p></article>
         </div>
       </div>
     </section>
 
     <section class="yq-section yq-packaging" id="packaging" aria-labelledby="yq-pack-title">
       <div class="yq-wrap yq-split">
-        <div class="yq-split-copy"><h2 id="yq-pack-title">The set.<br><em>The presentation.</em></h2><p>Complete your set with packaging for gifting, retail or events.</p><ul class="yq-tags yq-packaging-tags"><li>Gift boxes</li><li>Standard boxes</li></ul><dl class="yq-pack-specs"><div><dt>Shape</dt><dd>Box format and fit</dd></div><div><dt>Design</dt><dd>Your artwork and brand style</dd></div><div><dt>Text</dt><dd>Names, messages or product wording</dd></div></dl><p class="yq-small-note">Box materials and final packing details are confirmed with your order.</p></div>
-        <figure class="yq-pack-photo"><img id="yq-gift-image" src="/images/cake-knife-sets/gift-box.webp" alt="Gold rose-handle cake knife and server in a black window gift box" width="600" height="600" loading="lazy"></figure>
+        <div class="yq-split-copy"><h2 id="yq-pack-title">Choose a box<br><em>that suits the set.</em></h2><p>Gift boxes and standard boxes can be customized for the way you present your products. Tell us how the sets will be sold, given and shipped.</p><ul class="yq-tags yq-packaging-tags"><li>Gift boxes</li><li>Standard boxes</li></ul><dl class="yq-pack-specs"><div><dt>Format</dt><dd>Box shape and fit for your chosen set</dd></div><div><dt>Artwork</dt><dd>Your logo, design and colors</dd></div><div><dt>Wording</dt><dd>Names, a message or product information</dd></div></dl><p class="yq-small-note">We’ll agree the box materials, fit and artwork before production.</p></div>
+        <figure class="yq-pack-photo"><img id="yq-gift-image" src="/images/cake-knife-sets/gold-gift-box.webp" alt="Gold-filled cake knife and server in a blue box" width="600" height="600" loading="lazy"></figure>
       </div>
     </section>
 
     <section class="yq-section yq-process" id="process" aria-labelledby="yq-process-title">
       <div class="yq-wrap">
-        <div class="yq-section-head"><div><h2 id="yq-process-title">Your order.<br><em>Four clear steps.</em></h2></div></div>
+        <div class="yq-section-head"><div><h2 id="yq-process-title">How to order<br><em>your set.</em></h2></div></div>
         <div class="yq-step-grid">
-          <article class="yq-step"><div class="yq-step-num">01</div><h3>Share your brief</h3><p>Style, quantity, customization and destination.</p></article>
-          <article class="yq-step"><div class="yq-step-num">02</div><h3>Review the quote</h3><p>Confirm specifications, packaging, costs and timing.</p></article>
-          <article class="yq-step"><div class="yq-step-num">03</div><h3>Confirm the sample</h3><p>Review the finish, engraving and product details.</p></article>
-          <article class="yq-step"><div class="yq-step-num">04</div><h3>Prepare for dispatch</h3><p>Assembly, inspection and packing with progress updates.</p></article>
+          <article class="yq-step"><h3>Share your ideas</h3><p>Send a style reference, quantity and any engraving or packaging requests.</p></article>
+          <article class="yq-step"><h3>Review your quote</h3><p>We’ll go through the product details, price and schedule with you.</p></article>
+          <article class="yq-step"><h3>Approve a sample</h3><p>Check the finish, engraving and box fit before bulk production.</p></article>
+          <article class="yq-step"><h3>Prepare to ship</h3><p>Our team assembles, checks and packs the sets for dispatch.</p></article>
         </div>
         <div class="yq-sample-check"><h3>Sample checkpoints</h3><ul class="yq-tags"><li>Size &amp; grip</li><li>Finish &amp; assembly</li><li>Engraving</li><li>Box fit</li></ul></div>
         <div class="yq-lead-layout" id="lead-times">
-          <div><h3>Lead times<br><em>at a glance.</em></h3><p>Share your required arrival date and destination. Final timing depends on design, quantity and packaging.</p></div>
+          <div><h3>Plan your<br><em>order timing.</em></h3><p>Use these ranges as a starting point. Send your destination and required arrival date so we can confirm a schedule for your design and quantity.</p></div>
           <div><table class="yq-timing-table"><caption>Dispatch, sampling and production</caption><thead><tr><th scope="col">Order stage</th><th scope="col">Planning range</th></tr></thead><tbody><tr><th scope="row">In-stock dispatch</th><td>1–3 days</td></tr><tr><th scope="row">Bulk stock dispatch</th><td>3–7 days</td></tr><tr><th scope="row">Custom samples*</th><td>3–7 days</td></tr><tr><th scope="row">Custom bulk production</th><td>5–25 days</td></tr></tbody></table><p class="yq-small-note">*For samples requiring mold development; mold scope and timing are confirmed separately. Shipping transit is additional.</p></div>
         </div>
       </div>
@@ -153,22 +184,22 @@ const inquiryHref = `${site.inquiryUrl}?${new URLSearchParams({ product: 'Cake K
 
     <section class="yq-section" id="faq" aria-labelledby="yq-faq-title">
       <div class="yq-wrap yq-faq-layout">
-        <div class="yq-faq-intro"><h2 id="yq-faq-title">A few<br><em>useful answers.</em></h2></div>
+        <div class="yq-faq-intro"><h2 id="yq-faq-title">Questions<br><em>before you order.</em></h2></div>
         <div class="yq-faq-list">
-          <details open><summary>What is included in a set?</summary><p>One cake knife and one matching server. Dimensions, materials and packaging are confirmed for the selected design.</p></details>
-          <details><summary>Can you engrave names, dates or a logo?</summary><p>Yes. Send your text or artwork, preferred position and size. We confirm the layout and engraving approach for the product.</p></details>
-          <details><summary>What is the minimum order quantity?</summary><p>Minimums depend on the style, customization and packaging. Share your estimated quantity so we can confirm.</p></details>
-          <details><summary>Can I request a sample?</summary><p>Yes. Sample availability, cost and timing are confirmed for your design. New shapes may require separately quoted mold development.</p></details>
-          <details><summary>Can I customize the gift box?</summary><p>Yes. Gift and standard boxes support custom shape, design and wording. Materials, fit and artwork are confirmed with your order.</p></details>
-          <details><summary>Are the sets dishwasher safe?</summary><p>Care depends on the finish, decoration and handle construction. Confirm model-specific instructions; use gentle hand washing and prompt drying until confirmed.</p></details>
-          <details><summary>What product specifications can I request?</summary><p>Ask for component materials, knife and server dimensions, handle details and care instructions. Share any product-document requirements with your inquiry.</p></details>
-          <details><summary>Does the lead time include shipping?</summary><p>No. The ranges above cover dispatch, sampling or production. Transit is additional; include your destination and required arrival date.</p></details>
+          <details open><summary>What is included in a set?</summary><p>Each set has one cake knife and one matching server. We’ll confirm the dimensions, materials and packaging for the design you choose.</p></details>
+          <details><summary>Can you engrave names, dates or a logo?</summary><p>Yes. Send the exact wording or logo artwork, along with your preferred position and size. We’ll check the layout and engraving method for your chosen set.</p></details>
+          <details><summary>What is the minimum order quantity?</summary><p>It depends on the style and the changes you need. Tell us your estimated quantity and packaging preference, and we’ll confirm the minimum in your quote.</p></details>
+          <details><summary>Can I request a sample?</summary><p>Yes. Ask us about a sample of your preferred design. We’ll confirm the cost and timing, including any mold work needed for a new shape.</p></details>
+          <details><summary>Can I customize the gift box?</summary><p>Yes. We can discuss the box shape, design and wording for gift or standard packaging. Send your artwork or a reference to get started.</p></details>
+          <details><summary>How should I clean the set?</summary><p>Wash gently by hand and dry after use. Care requirements depend on the handle, decoration and finish, so ask us for instructions for your chosen design before using a dishwasher.</p></details>
+          <details><summary>What product details can you provide?</summary><p>Ask for the knife and server dimensions, component materials, handle details and care instructions. Let us know if you need particular product documents for your market.</p></details>
+          <details><summary>Does the lead time include shipping?</summary><p>No. These ranges cover preparation or production before dispatch. Shipping time is additional, so please include your destination and required arrival date.</p></details>
         </div>
       </div>
     </section>
 
     <section class="yq-wrap yq-quote" id="quote" aria-labelledby="yq-quote-title">
-      <div class="yq-quote-inner"><h2 id="yq-quote-title">Let’s create<br><em>your set.</em></h2><p>Send your preferred style and project details for a tailored quotation.</p><ul class="yq-tags yq-quote-tags" aria-label="Inquiry checklist"><li>Quantity</li><li>Engraving or logo</li><li>Packaging</li><li>Destination &amp; date</li></ul><a class="yq-primary" data-quote-link href={inquiryHref}>Request a Custom Quote <span class="yq-arrow" aria-hidden="true">↗</span></a><p class="yq-quote-note" id="yq-quote-selection" aria-live="polite">Selected starting style: Rose handles</p><p class="yq-quote-note">Reference photos, sketches and artwork welcome.</p></div>
+      <div class="yq-quote-inner"><h2 id="yq-quote-title">Have a set<br><em>in mind?</em></h2><p>Send us your preferred style, quantity and the details you’d like to add. We’ll come back with options and a quote.</p><ul class="yq-tags yq-quote-tags" aria-label="Inquiry checklist"><li>Quantity</li><li>Engraving or logo</li><li>Packaging</li><li>Destination &amp; date</li></ul><a class="yq-primary" data-quote-link href={inquiryHref}>Request a Quote</a><p class="yq-quote-note" id="yq-quote-selection" aria-live="polite">Style for your inquiry: Filled handles</p><p class="yq-quote-note">You can also send reference photos, sketches or artwork.</p></div>
     </section>
   </main>
     </div>
@@ -177,22 +208,18 @@ const inquiryHref = `${site.inquiryUrl}?${new URLSearchParams({ product: 'Cake K
   <script>
     const root = document.getElementById('yq-cake-page');
     if (root) {
-      const styles = {
-        rose: { name: 'Rose handles', alt: 'Gold-tone cake knife and server with rose-shaped handles' },
-        faceted: { name: 'Faceted handles', alt: 'Silver-tone cake knife and server with clear faceted handle ends' },
-        decorated: { name: 'Hand-decorated handles', alt: 'Cake knife and server with hand-decorated sparkling handles' },
-      };
-      type Style = keyof typeof styles;
+      const cards = Array.from(root.querySelectorAll<HTMLElement>('[data-style]'));
+      const styles = Object.fromEntries(cards.map((card) => [card.dataset.style!, card.dataset.styleName!]));
+      type Style = 'filled' | 'studded' | 'metal';
       const modes = ['handles', 'finishes', 'engraving', 'packaging'] as const;
       type Mode = typeof modes[number];
-      let selectedStyle: Style = 'rose';
+      let selectedStyle: Style = 'filled';
       let selectedMode: Mode = 'handles';
       const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-custom]'));
       const visual = root.querySelector<HTMLImageElement>('#yq-custom-image');
       const sample = root.querySelector<HTMLElement>('#yq-engraving-sample');
       const panel = root.querySelector<HTMLElement>('#yq-custom-panel');
       const selection = root.querySelector<HTMLElement>('#yq-quote-selection');
-      const imageFor = (style: Style) => root.querySelector<HTMLImageElement>(`[data-style="${style}"] img`);
 
       function render() {
         tabs.forEach((tab) => {
@@ -208,21 +235,29 @@ const inquiryHref = `${site.inquiryUrl}?${new URLSearchParams({ product: 'Cake K
           const params = new URLSearchParams({
             product: 'Cake Knife & Server Sets',
             order_type: 'custom',
-            design: styles[selectedStyle].name,
+            design: styles[selectedStyle],
           });
           link.href = `${root!.dataset.inquiryUrl || '/file-upload/'}?${params.toString()}`;
         });
-        if (selection) selection.textContent = `Selected starting style: ${styles[selectedStyle].name}`;
+        if (selection) selection.textContent = `Style for your inquiry: ${styles[selectedStyle]}`;
+        root!.querySelectorAll<HTMLButtonElement>('[data-select-style]').forEach((button) => {
+          button.setAttribute('aria-pressed', String(button.dataset.selectStyle === selectedStyle));
+        });
         const engraving = selectedMode === 'engraving';
         if (sample) sample.hidden = !engraving;
         if (visual) {
           visual.hidden = engraving;
-          const image = selectedMode === 'packaging'
-            ? root!.querySelector<HTMLImageElement>('#yq-gift-image')
-            : imageFor(selectedMode === 'finishes' ? 'rose' : selectedStyle);
-          if (!engraving && image) {
-            visual.src = image.src;
-            visual.alt = image.alt;
+          const card = cards.find((item) => item.dataset.style === selectedStyle);
+          const giftImage = root!.querySelector<HTMLImageElement>('#yq-gift-image');
+          if (selectedMode === 'packaging' && giftImage) {
+            visual.src = giftImage.src;
+            visual.alt = giftImage.alt;
+          } else if (selectedMode === 'finishes') {
+            visual.src = '/images/cake-knife-sets/gold-filled-set.webp';
+            visual.alt = 'Gold-filled cake knife and server on a plate';
+          } else if (!engraving && card?.dataset.detailSrc) {
+            visual.src = card.dataset.detailSrc;
+            visual.alt = card.dataset.detailAlt || '';
           }
         }
       }

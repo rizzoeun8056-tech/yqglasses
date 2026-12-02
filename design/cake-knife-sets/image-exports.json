@@ -1,42 +1,66 @@
 [
   {
-    "source": "knowledge-base/assets/cake-knife-server/oh42053/oh42053-clear-filled-handle-pair.webp",
-    "output": "public/images/cake-knife-sets/faceted-pair.webp",
+    "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/amber-handle-set.webp",
+    "output": "public/images/cake-knife-sets/amber-handle-set.webp",
     "width": 600,
     "height": 600,
-    "bytes": 38506,
-    "quality": 86
+    "bytes": 28306,
+    "alt": "Cake knife and server with amber-filled handles"
   },
   {
-    "source": "knowledge-base/assets/cake-knife-server/studded-handle/studded-handle-knife-server-pair-black.webp",
-    "output": "public/images/cake-knife-sets/studded-pair.webp",
+    "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/silver-filled-set.webp",
+    "output": "public/images/cake-knife-sets/silver-filled-set.webp",
     "width": 600,
     "height": 600,
-    "bytes": 12116,
-    "quality": 86
+    "bytes": 28970,
+    "alt": "Silver-filled cake knife and server on a plate"
   },
   {
-    "source": "knowledge-base/assets/cake-knife-server/oh42029/oh42029-gold-rose-knife-server-pair.webp",
-    "output": "public/images/cake-knife-sets/rose-pair.webp",
+    "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/gold-studded-set.webp",
+    "output": "public/images/cake-knife-sets/gold-studded-set.webp",
     "width": 600,
     "height": 600,
-    "bytes": 52636,
-    "quality": 86
+    "bytes": 28620,
+    "alt": "Cake knife and server with gold studded handles"
   },
   {
-    "source": "knowledge-base/assets/cake-knife-server/studded-handle/studded-handle-closeup-black.webp",
-    "output": "public/images/cake-knife-sets/studded-detail.webp",
+    "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/silver-handle-set.webp",
+    "output": "public/images/cake-knife-sets/silver-handle-set.webp",
     "width": 600,
     "height": 600,
-    "bytes": 25166,
-    "quality": 86
+    "bytes": 29370,
+    "alt": "Silver-handled cake knife and server on a plate"
   },
   {
-    "source": "knowledge-base/assets/cake-knife-server/oh42029/oh42029-gold-rose-knife-server-gift-box.webp",
-    "output": "public/images/cake-knife-sets/gift-box.webp",
+    "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/gold-set-plate.webp",
+    "output": "public/images/cake-knife-sets/gold-set-plate.webp",
     "width": 600,
     "height": 600,
-    "bytes": 45804,
-    "quality": 86
+    "bytes": 25784,
+    "alt": "Gold-filled cake knife and server beside yellow tulips"
+  },
+  {
+    "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/silver-handle-detail.webp",
+    "output": "public/images/cake-knife-sets/silver-handle-detail.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 29232,
+    "alt": "Close-up of a silver-filled transparent handle"
+  },
+  {
+    "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/gold-filled-set.webp",
+    "output": "public/images/cake-knife-sets/gold-filled-set.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 28230,
+    "alt": "Gold-filled cake knife and server on a plate"
+  },
+  {
+    "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/gold-gift-box.webp",
+    "output": "public/images/cake-knife-sets/gold-gift-box.webp",
+    "width": 600,
+    "height": 600,
+    "bytes": 29782,
+    "alt": "Gold-filled cake knife and server in a blue box"
   }
 ]
