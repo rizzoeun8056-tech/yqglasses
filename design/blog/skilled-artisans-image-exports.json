@@ -1,0 +1,46 @@
+{
+  "article": "why-skilled-artisans-matter-in-making-cake-serving-sets",
+  "originals_preserved": true,
+  "limit_bytes_exclusive": 30000,
+  "images": [
+    {
+      "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/clear-handle-set.webp",
+      "file": "public/images/blog/cake-serving-set-white-filled-handles.webp",
+      "retouched": true,
+      "width": 600,
+      "height": 600,
+      "bytes": 29860,
+      "format": "WEBP",
+      "quality": "existing retouched export",
+      "alt": "Cake serving set with white rhinestone-filled handles",
+      "sha256": "ab1d2c6ce0a6ba24ac58f470025620ffe211edaa8d7edd8512e80f07d03c47ba"
+    },
+    {
+      "source": "public/images/about/cake-serving-batch.webp",
+      "retouched_master": "/Users/laotie/.codex/generated_images/01a23b65-86f7-72c0-a4ed-53abf067984c/exec-81e4ae9b-ae1d-45ec-8ecd-c7a2e03fbb42.png",
+      "file": "public/images/blog/cake-serving-set-factory.webp",
+      "retouched": true,
+      "retouching_tool": "built-in image_gen",
+      "retouching_brief": "Light exposure, color-cast and clarity correction of the supplied factory photograph. Preserve the products, worktable, protective sleeves and original arrangement. No added people, machinery, products or factory scene.",
+      "width": 600,
+      "height": 450,
+      "bytes": 29338,
+      "format": "WEBP",
+      "quality": 18,
+      "alt": "Cake knives and servers on a YQGlasses workbench",
+      "sha256": "3b3132c4126b832b08a2d575ab4c64792d5524089f07817ca978b16b6e7160f4"
+    },
+    {
+      "source": "knowledge-base/assets/cake-knife-server/decorative-handle-sets/gold-studded-set.webp",
+      "file": "public/images/blog/cake-serving-set-studded-handles.webp",
+      "retouched": true,
+      "width": 600,
+      "height": 600,
+      "bytes": 28620,
+      "format": "WEBP",
+      "quality": "existing retouched export",
+      "alt": "Cake knife and server with gold studded handles",
+      "sha256": "c40e0a88dbfbb453e8488d64e27239475aed12119ad0c902d70f828368e419da"
+    }
+  ]
+}

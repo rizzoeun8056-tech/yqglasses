@@ -10,6 +10,7 @@ import bulkShippingGuide from './blog/reduce-bulk-cake-knife-server-set-shipping
 import champagnePremiumGuide from './blog/champagne-glasses-premium-price.json';
 import scratchedCakeGuide from './blog/why-did-cake-knife-and-server-set-arrive-scratched.json';
 import bendingPreventionGuide from './blog/prevent-cake-knife-and-server-set-bending.json';
+import skilledArtisansGuide from './blog/why-skilled-artisans-matter-in-making-cake-serving-sets.json';
 
 export const blogCategories = [
   { id: 'champagne-glassware', label: 'Champagne Glassware' },
@@ -45,6 +46,31 @@ interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'why-skilled-artisans-matter-in-making-cake-serving-sets',
+    publishedAt: '2026-12-03T12:00:00+08:00',
+    category: 'cake-knife-set',
+    title: skilledArtisansGuide.title,
+    description: 'Experienced assembly staff help keep joints secure, batches consistent and rework under control. See how YQGlasses applies over ten years of experience on its own hand assembly line.',
+    seo: {
+      title: 'Why Skilled Artisans Matter in Making Cake Serving Sets',
+      description: "Why Skilled Artisans Matter in Making Cake Serving Sets: how YQGlasses' experienced assembly team helps prevent loose joints, rework and batch variation.",
+      keywords: 'Why Skilled Artisans Matter in Making Cake Serving Sets',
+      primaryKeyword: 'Why Skilled Artisans Matter in Making Cake Serving Sets',
+    },
+    image: '/images/blog/cake-serving-set-white-filled-handles.webp',
+    imageWidth: 600,
+    imageHeight: 600,
+    alt: 'Cake serving set with white rhinestone-filled handles',
+    introSubtitle: skilledArtisansGuide.introSubtitle,
+    intro: skilledArtisansGuide.intro,
+    introLinkText: 'cake knife and server sets',
+    sections: skilledArtisansGuide.sections,
+    showHeroDescription: true,
+    showProductCta: true,
+    productUrl: '/cake-knife-server-sets/',
+    productLabel: 'Explore custom cake knife and server sets',
+  },
   {
     slug: 'prevent-cake-knife-and-server-set-bending',
     publishedAt: '2026-11-17T12:00:00+08:00',
