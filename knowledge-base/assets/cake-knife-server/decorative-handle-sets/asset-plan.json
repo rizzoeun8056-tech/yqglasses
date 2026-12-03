@@ -1,0 +1,146 @@
+[
+  {
+    "source_id": 1,
+    "slug": "amber-handle-set",
+    "title": "琥珀色手柄刀铲",
+    "alt": "Cake knife and server with amber-filled handles",
+    "category": "scene",
+    "recommended_use": "产品主图、博客配图"
+  },
+  {
+    "source_id": 2,
+    "slug": "gold-studded-set",
+    "title": "金色点缀手柄刀铲",
+    "alt": "Cake knife and server with gold studded handles",
+    "category": "scene",
+    "recommended_use": "款式展示、产品卡片"
+  },
+  {
+    "source_id": 3,
+    "slug": "clear-handle-set",
+    "title": "透明手柄盘上展示",
+    "alt": "Clear-handled cake knife and server on a plate",
+    "category": "scene",
+    "recommended_use": "场景展示、博客配图"
+  },
+  {
+    "source_id": 4,
+    "slug": "amber-gift-box",
+    "title": "琥珀色手柄礼盒",
+    "alt": "Amber-handled cake knife and server in a blue box",
+    "category": "packaging",
+    "recommended_use": "礼盒包装、送礼内容"
+  },
+  {
+    "source_id": 5,
+    "slug": "gold-studded-pair",
+    "title": "金色装饰手柄白底图",
+    "alt": "Gold-studded cake knife and server on white",
+    "category": "scene",
+    "recommended_use": "产品卡片、款式展示"
+  },
+  {
+    "source_id": 6,
+    "slug": "gold-filled-set",
+    "title": "金色填充手柄刀铲",
+    "alt": "Gold-filled cake knife and server on a plate",
+    "category": "scene",
+    "recommended_use": "产品主图、婚庆内容"
+  },
+  {
+    "source_id": 7,
+    "slug": "silver-handle-set",
+    "title": "银色手柄刀铲",
+    "alt": "Silver-handled cake knife and server on a plate",
+    "category": "scene",
+    "recommended_use": "简洁款式展示"
+  },
+  {
+    "source_id": 8,
+    "slug": "silver-square-set",
+    "title": "银色方柄刀铲",
+    "alt": "Cake knife and server with silver square handles",
+    "category": "scene",
+    "recommended_use": "产品卡片、款式展示"
+  },
+  {
+    "source_id": 9,
+    "slug": "gold-square-set",
+    "title": "金色方柄刀铲",
+    "alt": "Cake knife and server with gold square handles",
+    "category": "scene",
+    "recommended_use": "婚庆内容、款式展示"
+  },
+  {
+    "source_id": 10,
+    "slug": "silver-studded-size",
+    "title": "银色点缀手柄尺寸参考",
+    "alt": "Cake knife and server dimension diagram",
+    "category": "reference",
+    "recommended_use": "仅作该画面产品的尺寸参考"
+  },
+  {
+    "source_id": 11,
+    "slug": "silver-filled-set",
+    "title": "银色填充手柄刀铲",
+    "alt": "Silver-filled cake knife and server on a plate",
+    "category": "scene",
+    "recommended_use": "产品主图、博客配图"
+  },
+  {
+    "source_id": 12,
+    "slug": "silver-handle-detail",
+    "title": "银色填充手柄细节",
+    "alt": "Close-up of a silver-filled transparent handle",
+    "category": "detail",
+    "recommended_use": "透明手柄及填充装饰细节"
+  },
+  {
+    "source_id": 13,
+    "slug": "silver-set-crossed",
+    "title": "银色填充刀铲交叉图",
+    "alt": "Silver-filled cake knife and server crossed on a plate",
+    "category": "scene",
+    "recommended_use": "场景展示、博客插图"
+  },
+  {
+    "source_id": 14,
+    "slug": "amber-set-crossed",
+    "title": "琥珀色手柄交叉图",
+    "alt": "Amber-handled cake knife and server crossed on white",
+    "category": "scene",
+    "recommended_use": "款式展示、博客插图"
+  },
+  {
+    "source_id": 15,
+    "slug": "amber-handle-detail",
+    "title": "琥珀色手柄细节",
+    "alt": "Close-up of amber-filled handles with gold caps",
+    "category": "detail",
+    "recommended_use": "手柄填充及端部细节"
+  },
+  {
+    "source_id": 16,
+    "slug": "gold-set-crossed",
+    "title": "金色填充刀铲交叉图",
+    "alt": "Gold-filled cake knife and server crossed on a plate",
+    "category": "scene",
+    "recommended_use": "场景展示、博客插图"
+  },
+  {
+    "source_id": 17,
+    "slug": "gold-set-plate",
+    "title": "金色填充刀铲摆盘图",
+    "alt": "Gold-filled cake knife and server beside yellow tulips",
+    "category": "scene",
+    "recommended_use": "婚庆场景、博客插图"
+  },
+  {
+    "source_id": 18,
+    "slug": "gold-gift-box",
+    "title": "金色填充手柄礼盒",
+    "alt": "Gold-filled cake knife and server in a blue box",
+    "category": "packaging",
+    "recommended_use": "礼盒包装、送礼内容"
+  }
+]

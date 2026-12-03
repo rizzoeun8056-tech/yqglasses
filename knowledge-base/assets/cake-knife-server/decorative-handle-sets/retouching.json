@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: lighting-weather. Asset type: natural catalog product photograph. Edit target: the one referenced photograph. Apply a restrained photographic cleanup only: gently neutralize unwanted color casts, slightly balance exposure, lightly improve local contrast and clarity. Keep the original backdrop and props, original composition and aspect ratio, exact knife/server/box geometry, silhouettes, serrations, fittings, handle design, decorative particle structure, true colors, steel reflections and natural soft shadows. This is documentation of an existing product, not a redesigned product. Preserve the scene faithfully. No added objects, sparkles, beauty glow, cinematic grading, CGI look, text, logos, watermarks, borders or collage. Do not clip the steel highlights, oversaturate gold or flowers, or crop any part of the product.",
+  "first_image_prompt": "Use case: lighting-weather. Asset type: truthful catalog product photo for a local image library. Edit target: the single referenced photograph. Apply only a very subtle photographic cleanup: gently neutralize the gray cast on the existing white tabletop, lightly balance exposure and local contrast, preserve true orange/gold colors, preserve natural steel reflections and realistic soft shadows. Keep the exact same knife, server, their silhouettes, serrations, proportions, handle contents, metal fittings, composition, plate/flowers if any, and all original objects. Do not replace the backdrop, relocate or add objects, create sparkles, beautify the product design, blur details, overexpose, or render a CGI look. No added text, logos, branding, watermarks, borders or collage. Output one single square photograph matching the reference composition.",
+  "images": [
+    {
+      "source_id": 1,
+      "master": "masters/amber-handle-set.png",
+      "sha256": "3c7007296bb17bbd9e414ab349cd8bf94096c487c8f22f5130ea9528390028c3"
+    },
+    {
+      "source_id": 2,
+      "master": "masters/gold-studded-set.png",
+      "sha256": "7d0b3b5302ab96eb52a6583a829c0928159b7b8ee0c17d030a8d8c56cf4fa67e"
+    },
+    {
+      "source_id": 3,
+      "master": "masters/clear-handle-set.png",
+      "sha256": "4c621f09fa3360930a8143a5c6c1a11498ab0ae59cfcdff9dd65dd0929060c34"
+    },
+    {
+      "source_id": 4,
+      "master": "masters/amber-gift-box.png",
+      "sha256": "e9db7de8f57efb66754796a4409c1044f4ef1f67f6595f00c18e68f9372d5485"
+    },
+    {
+      "source_id": 5,
+      "master": "masters/gold-studded-pair.png",
+      "sha256": "b88f8c7c93326bc46731e134b5695d401711ee433e7525a744abec3d9b4c2e57"
+    },
+    {
+      "source_id": 6,
+      "master": "masters/gold-filled-set.png",
+      "sha256": "e083cfa1fa875c2a5673c8b7ce3446abd75267709dfbe5750c8508c0d616833f"
+    },
+    {
+      "source_id": 7,
+      "master": "masters/silver-handle-set.png",
+      "sha256": "57eb3e4c23715a46dcd312b8f91fe28b4facd01044d90ff47ebdafceb154e137"
+    },
+    {
+      "source_id": 8,
+      "master": "masters/silver-square-set.png",
+      "sha256": "44502c01e83f1aca11edb197dce9568e90d6ba65c25c5384eb3a116fc5dee8be"
+    },
+    {
+      "source_id": 9,
+      "master": "masters/gold-square-set.png",
+      "sha256": "ac3ccee3a1a13bb67d6b2288d4f70630f6275470e6c1daaad588510dd14a17be"
+    },
+    {
+      "source_id": 11,
+      "master": "masters/silver-filled-set.png",
+      "sha256": "df41179d21099fcda1bbaca2847ecf34b73dde8b5987d05596c82dd72bc63814"
+    },
+    {
+      "source_id": 12,
+      "master": "masters/silver-handle-detail.png",
+      "sha256": "36d10f7c61d0217565f00e746677f5de991c38a78c3ce89019536200a2d3bbc5"
+    },
+    {
+      "source_id": 13,
+      "master": "masters/silver-set-crossed.png",
+      "sha256": "6519cc5cb123c423d792058b42ac7ce65b534413a5f26bf19e2f2bbfa2d832a9"
+    },
+    {
+      "source_id": 14,
+      "master": "masters/amber-set-crossed.png",
+      "sha256": "186d2bf72d0049ed5fc43c42297ba29ca2678a370764dd75ad11821b97383463"
+    },
+    {
+      "source_id": 15,
+      "master": "masters/amber-handle-detail.png",
+      "sha256": "91c34b4c769a232cb52d517b0848a1d1f284fa66f50d6dbd0e717593331d95c3"
+    },
+    {
+      "source_id": 16,
+      "master": "masters/gold-set-crossed.png",
+      "sha256": "173555eea4cd3837d8552dc4ffa00f44ef1fa1c20329022a83ea9140acc87a53"
+    },
+    {
+      "source_id": 17,
+      "master": "masters/gold-set-plate.png",
+      "sha256": "af5de1c2a8b49c003718c1c0f281d34caad4c0fc1c0a273f616c8ab7b8d84aea"
+    },
+    {
+      "source_id": 18,
+      "master": "masters/gold-gift-box.png",
+      "sha256": "321c18c37505d369ddbfd702aae488b6a6bf525fb5bcdb9a9bc3a11e71bb8583"
+    }
+  ],
+  "source8_prompt": "Use case: lighting-weather. Asset type: natural catalog product photograph. Edit target: the one referenced photograph. Apply a restrained photographic cleanup only: gently neutralize unwanted color casts, slightly balance exposure, lightly improve local contrast and clarity. Keep the original backdrop and props, original composition and aspect ratio, exact knife/server/box geometry, silhouettes, serrations, fittings, handle design, decorative particle structure, true colors, steel reflections and natural soft shadows. This is documentation of an existing product, not a redesigned product. Preserve the scene faithfully. No added objects, sparkles, beauty glow, cinematic grading, CGI look, text, logos, watermarks, borders or collage. Do not clip the steel highlights, oversaturate gold or flowers, or crop any part of the product. Preserve the tall portrait aspect ratio and large empty area above the full products."
+}

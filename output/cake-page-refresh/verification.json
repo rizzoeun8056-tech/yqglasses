@@ -1,0 +1,120 @@
+{
+  "route": "/cake-knife-server-sets/",
+  "date": "2026-12-02",
+  "page_images": 8,
+  "image_format": "WebP",
+  "dimensions": [
+    600,
+    600
+  ],
+  "exclusive_byte_limit": 30000,
+  "astro_check": "0 errors, 0 warnings, 0 hints",
+  "build": "passed",
+  "blog_images": "37 passed",
+  "blog_indexing": "13 pages passed, 4 redirects skipped",
+  "ui_checks": {
+    "style_and_customization_combinations": 12,
+    "keyboard_tabs": "passed",
+    "faq": "passed",
+    "mobile_navigation": "passed",
+    "viewport_widths": [
+      390,
+      768,
+      1440
+    ],
+    "horizontal_overflow": false,
+    "browser_errors": 0
+  },
+  "publication": "published and verified on the live website",
+  "source_files": [
+    "src/pages/cake-knife-server-sets/index.astro",
+    "src/styles/cake-knife-product.css",
+    "design/cake-knife-sets/README.md",
+    "design/cake-knife-sets/image-exports.json",
+    "public/images/cake-knife-sets/amber-handle-set.webp",
+    "public/images/cake-knife-sets/silver-filled-set.webp",
+    "public/images/cake-knife-sets/gold-studded-set.webp",
+    "public/images/cake-knife-sets/silver-handle-set.webp",
+    "public/images/cake-knife-sets/gold-set-plate.webp",
+    "public/images/cake-knife-sets/silver-handle-detail.webp",
+    "public/images/cake-knife-sets/gold-filled-set.webp",
+    "public/images/cake-knife-sets/gold-gift-box.webp"
+  ],
+  "source_commit": "3ecef46f221c69c76afad33c9e1dd567d13e559e",
+  "main_page_commit": "7e978b1c5bc16a1309b5941d4730d849fecf3c69",
+  "static_commit": "4bacd6f3678f1e431df79a7decb4dcf913265a9c",
+  "workflow_url": "https://github.com/rizzoeun8056-tech/yqglasses/actions/runs/46841390188",
+  "url": "https://yqglasses.com/cake-knife-server-sets/",
+  "online_checks": {
+    "http_status": 200,
+    "main_content_matches_tested_build": true,
+    "server_html_additions": "Cloudflare email protection and analytics",
+    "robots": "index, follow",
+    "canonical": "https://yqglasses.com/cake-knife-server-sets/",
+    "social_image": "https://yqglasses.com/images/cake-knife-sets/amber-handle-set.webp",
+    "images": [
+      {
+        "url": "https://yqglasses.com/images/cake-knife-sets/amber-handle-set.webp",
+        "status": 200,
+        "bytes": 28306,
+        "matches_local": true
+      },
+      {
+        "url": "https://yqglasses.com/images/cake-knife-sets/silver-filled-set.webp",
+        "status": 200,
+        "bytes": 28970,
+        "matches_local": true
+      },
+      {
+        "url": "https://yqglasses.com/images/cake-knife-sets/gold-studded-set.webp",
+        "status": 200,
+        "bytes": 28620,
+        "matches_local": true
+      },
+      {
+        "url": "https://yqglasses.com/images/cake-knife-sets/silver-handle-set.webp",
+        "status": 200,
+        "bytes": 29370,
+        "matches_local": true
+      },
+      {
+        "url": "https://yqglasses.com/images/cake-knife-sets/gold-set-plate.webp",
+        "status": 200,
+        "bytes": 25784,
+        "matches_local": true
+      },
+      {
+        "url": "https://yqglasses.com/images/cake-knife-sets/silver-handle-detail.webp",
+        "status": 200,
+        "bytes": 29232,
+        "matches_local": true
+      },
+      {
+        "url": "https://yqglasses.com/images/cake-knife-sets/gold-filled-set.webp",
+        "status": 200,
+        "bytes": 28230,
+        "matches_local": true
+      },
+      {
+        "url": "https://yqglasses.com/images/cake-knife-sets/gold-gift-box.webp",
+        "status": 200,
+        "bytes": 29782,
+        "matches_local": true
+      }
+    ],
+    "scripts_and_stylesheets": [
+      {
+        "file": "/_astro/BrandAssets.CUpT__0T.css",
+        "status": 200,
+        "bytes": 28201,
+        "matches_local": true
+      },
+      {
+        "file": "/_astro/index.DEcNejjr.css",
+        "status": 200,
+        "bytes": 30184,
+        "matches_local": true
+      }
+    ]
+  }
+}
