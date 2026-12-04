@@ -1,0 +1,352 @@
+{
+  "title": "Cake knife and server production examples",
+  "updated": "2026-12-04",
+  "source": "Fifteen original photographs supplied by the user in this chat; similar designs are archived",
+  "page": "/cake-knife-server-sets/#projects",
+  "originals_preserved": true,
+  "uniform_aspect_ratio": "1:1",
+  "exclusive_max_bytes": 30000,
+  "images": [
+    {
+      "id": 1,
+      "name": "clear-faceted-handles",
+      "original": "originals/clear-faceted-handles.jpg",
+      "source_filename": "codex-clipboard-7d5bf0fe-c9ce-438a-99ca-06a807ff5f4d.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "36ef74b8fbdcaa83ced1c35f774a22fde6e4a64d5957c489ea9ffa689e6fa4d7",
+      "file": "public/images/cake-knife-sets/projects/clear-faceted-handles.webp",
+      "alt": "Metal cake set with clear faceted handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 28938,
+      "format": "WEBP",
+      "quality": 92,
+      "sha256": "921531b2f23095aad336f0379e72cd28b0ce9182f61c0aae1d4d26fa2439c426",
+      "alt_words": 7,
+      "displayed": true
+    },
+    {
+      "id": 2,
+      "name": "gold-inset-handles",
+      "original": "originals/gold-inset-handles.jpg",
+      "source_filename": "codex-clipboard-529ac409-00f9-4849-b4c4-ed92363517e3.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "2dd7c1700b0f5f57229c320bcae05015d1ce019372728809a9d3b75c208ea9c4",
+      "file": "public/images/cake-knife-sets/projects/gold-inset-handles.webp",
+      "alt": "Metal cake set with framed rhinestone handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 29968,
+      "format": "WEBP",
+      "quality": 57,
+      "sha256": "fafeb33ad2abee8aafee0fea85a3448d67de0c58f2a5869f884ae0f65fd303ef",
+      "alt_words": 7,
+      "displayed": true
+    },
+    {
+      "id": 3,
+      "name": "gold-square-handles",
+      "original": "originals/gold-square-handles.jpg",
+      "source_filename": "codex-clipboard-573595ce-0c4a-4310-bf93-83c7ed22c5a0.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "70481a24489aedc310452504c6468c8738e80fdd89bd9589a4b7e4c5ef1ebd7e",
+      "file": "knowledge-base/assets/cake-knife-server/production-examples/alternates/gold-square-handles.webp",
+      "alt": "Metal cake set with gold-tone square handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 27108,
+      "format": "WEBP",
+      "quality": 93,
+      "sha256": "0231a1a52717706894baad908159821a663a69bc2950dee96e6a2bbf3ec2379e",
+      "alt_words": 7,
+      "displayed": false,
+      "exclusion_reason": "Similar rectangular handle design retained as gold-crossed-set"
+    },
+    {
+      "id": 4,
+      "name": "gold-crossed-set",
+      "original": "originals/gold-crossed-set.jpg",
+      "source_filename": "codex-clipboard-a537f383-fb8e-483b-bac3-3eb8d1c6ec34.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "adb4949e351b1d8d15cd9e559c6331a2b06693971b5a56f6c54b49531d4a5da0",
+      "file": "public/images/cake-knife-sets/projects/gold-crossed-set.webp",
+      "alt": "Gold-tone metal cake set with rectangular handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 29714,
+      "format": "WEBP",
+      "quality": 85,
+      "sha256": "656b6111889c97acd9a9bf7ff954c4d00a9b7a7bd858fbdf0d8a568baf9f4984",
+      "alt_words": 7,
+      "displayed": true
+    },
+    {
+      "id": 5,
+      "name": "silver-heart-handles",
+      "original": "originals/silver-heart-handles.jpg",
+      "source_filename": "codex-clipboard-07318857-feae-4fc6-a6aa-f71d6330f267.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "931392746a692eef57648aeb18a7ed076acd437366463d811b12029f70935a2d",
+      "file": "public/images/cake-knife-sets/projects/silver-heart-handles.webp",
+      "alt": "Silver-tone metal cake set with openwork hearts",
+      "width": 600,
+      "height": 600,
+      "bytes": 24584,
+      "format": "WEBP",
+      "quality": 95,
+      "sha256": "4556971a33b7fcb8a7932eed220e5c69dc42c34ddb00eb9a9926e1c488fda7ba",
+      "alt_words": 7,
+      "displayed": true
+    },
+    {
+      "id": 6,
+      "name": "silver-studded-handles",
+      "original": "originals/silver-studded-handles.jpg",
+      "source_filename": "codex-clipboard-04941a50-dc20-4c90-9d91-b5006c8450da.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "3a9e89607c1b90c15df97417c43d7a99fa19d53fc3648092dd86ffbe197d90ce",
+      "file": "knowledge-base/assets/cake-knife-server/production-examples/alternates/silver-studded-handles.webp",
+      "alt": "Metal cake set with silver-tone studded handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 29854,
+      "format": "WEBP",
+      "quality": 21,
+      "sha256": "f894e1b065bb86ac5d62fef85427ab52d05f40aa8f7984e4b7ff97c6c42af85b",
+      "alt_words": 7,
+      "displayed": false,
+      "exclusion_reason": "Similar fully studded handles replaced by the newly supplied slim-studded-handles photo"
+    },
+    {
+      "id": 7,
+      "name": "silver-heart-tips",
+      "original": "originals/silver-heart-tips.jpg",
+      "source_filename": "codex-clipboard-d77720ad-9a6b-4c5f-8631-9796a0eb214a.jpg",
+      "source_dimensions": [
+        800,
+        800
+      ],
+      "source_sha256": "c395310aa423f09f0159a09a2f40a1101b267a07855c6f9b4c38c50e08c0f258",
+      "file": "public/images/cake-knife-sets/projects/silver-heart-tips.webp",
+      "alt": "Metal cake set with rhinestone heart tips",
+      "width": 600,
+      "height": 600,
+      "bytes": 29954,
+      "format": "WEBP",
+      "quality": 36,
+      "sha256": "f62fafd2e4121061d4600d0716ecb367ea4030e2c4371d917eeff3f39de09f50",
+      "alt_words": 7,
+      "displayed": true
+    },
+    {
+      "id": 8,
+      "name": "gold-studded-handles",
+      "original": "originals/gold-studded-handles.jpg",
+      "source_filename": "codex-clipboard-451eaf77-cf6f-4e03-8071-acdc00f96056.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "fa41d5841ec3b04a522d438d15ae05f1a56ebb6d96525d0bbcc45780df057921",
+      "file": "public/images/cake-knife-sets/projects/gold-studded-handles.webp",
+      "alt": "Gold-tone cake set with rhinestone-covered metal handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 29150,
+      "format": "WEBP",
+      "quality": 93,
+      "sha256": "6873bd072e5a6ee22ebd8be865947a86903d027afdfa4a16f08e11de907ef68b",
+      "alt_words": 7,
+      "displayed": true
+    },
+    {
+      "id": 9,
+      "name": "silver-filled-handles",
+      "original": "originals/silver-filled-handles.jpg",
+      "source_filename": "codex-clipboard-eefa7c91-9823-42db-bf32-160a17822d25.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "5388553d746c63008d8d6dc5a85f123e1e81d911ee8ff5a8c4ec67ba9ac105ed",
+      "file": "public/images/cake-knife-sets/projects/silver-filled-handles.webp",
+      "alt": "Metal cake set with clear rhinestone-filled handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 27804,
+      "format": "WEBP",
+      "quality": 95,
+      "sha256": "d5122a28f1041067a9ed25a64a5e24c0d16cfca66b675257207593429ccaf80f",
+      "alt_words": 7,
+      "displayed": true
+    },
+    {
+      "id": 10,
+      "name": "amber-filled-handles",
+      "original": "originals/amber-filled-handles.jpg",
+      "source_filename": "codex-clipboard-9f90aede-ee8d-4212-8a62-d283b40035ac.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "07a7ad40b5299c761a6d4f092748b7ad2d3d9b4702c396d3b1c32f5a724ad7fe",
+      "file": "public/images/cake-knife-sets/projects/amber-filled-handles.webp",
+      "alt": "Metal cake set with amber-colored rhinestone handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 29532,
+      "format": "WEBP",
+      "quality": 33,
+      "sha256": "98f74bb5743bb27a7fd39b536d7267a970e0eafa907cacb4dbaca27ab12d21ab",
+      "alt_words": 7,
+      "displayed": true
+    },
+    {
+      "id": 11,
+      "name": "silver-inset-handles",
+      "original": "originals/silver-inset-handles.jpg",
+      "source_filename": "codex-clipboard-c83b7d28-b591-4f81-bc5c-c31f834007fd.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "2e4211228d95187c6d271eb43c557dbdac31a949b66f705e8f4f4d386920b940",
+      "file": "knowledge-base/assets/cake-knife-server/production-examples/alternates/silver-inset-handles.webp",
+      "alt": "Silver-tone metal cake set with rhinestone insets",
+      "width": 600,
+      "height": 600,
+      "bytes": 27808,
+      "format": "WEBP",
+      "quality": 95,
+      "sha256": "7de36373d22340d4cf71f0e486f03f0a01ad3306530b8e563849b2067940a66c",
+      "alt_words": 7,
+      "displayed": false,
+      "exclusion_reason": "Similar framed rhinestone handle design retained as gold-inset-handles"
+    },
+    {
+      "id": 12,
+      "name": "slim-studded-handles",
+      "original": "originals/slim-studded-handles.jpg",
+      "source_filename": "codex-clipboard-599b93bc-7c02-4b84-ba04-085ca05e9b59.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "0b92a338ba2a1626433773ae059eafd968afdba15c570fac13dae1ead6ea5eb8",
+      "file": "public/images/cake-knife-sets/projects/slim-studded-handles.webp",
+      "alt": "Metal cake set with fully studded handles",
+      "alt_words": 7,
+      "width": 600,
+      "height": 600,
+      "bytes": 27838,
+      "format": "WEBP",
+      "quality": 94,
+      "sha256": "43a1294e04a7649f3712ad907c8024b8d1f317636f4175f4056b3b543d9d29b6",
+      "displayed": true
+    },
+    {
+      "id": 13,
+      "name": "purple-openwork-handles",
+      "original": "originals/purple-openwork-handles.jpg",
+      "source_filename": "codex-clipboard-738e8c91-dcdc-44f9-8d22-e1d205a1c235.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "9d50120f70d65687e6b16beb8f84e39541ac0712bf1238b732b968affd077df5",
+      "file": "public/images/cake-knife-sets/projects/purple-openwork-handles.webp",
+      "alt": "Cake set with purple openwork metal handles",
+      "alt_words": 7,
+      "width": 600,
+      "height": 600,
+      "bytes": 29566,
+      "format": "WEBP",
+      "quality": 33,
+      "sha256": "7d612587fc547d0f7a80826a2702d565af4bf7d0008a3ab12cf5ef7021839339",
+      "displayed": true
+    },
+    {
+      "id": 14,
+      "name": "twine-wrapped-handles",
+      "original": "originals/twine-wrapped-handles.jpg",
+      "source_filename": "codex-clipboard-70eda89e-0de3-4514-8018-244186ccb52a.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "42a6539e673beae92dba55fa31edf6c367de41d0e0040b6c91a07e7b2e90c02d",
+      "file": "public/images/cake-knife-sets/projects/twine-wrapped-handles.webp",
+      "alt": "Stainless steel cake set with twine-wrapped handles",
+      "alt_words": 7,
+      "width": 600,
+      "height": 600,
+      "bytes": 29688,
+      "format": "WEBP",
+      "quality": 88,
+      "sha256": "7c77c7f304d242f35d16ff24183b6389bb0e49e3cd5ffb71ea5917b3c5943bb3",
+      "displayed": true
+    },
+    {
+      "id": 15,
+      "name": "gold-filled-handles",
+      "original": "originals/gold-filled-handles.jpg",
+      "source_filename": "codex-clipboard-1c5942fb-2abc-402a-9b68-deee21a3dc31.jpg",
+      "source_dimensions": [
+        1000,
+        1000
+      ],
+      "source_sha256": "f1a2f3ec69004906e294fa2202fa6c6bdbb85e1b717f1c7c5b88cabc2a493a73",
+      "file": "public/images/cake-knife-sets/projects/gold-filled-handles.webp",
+      "alt": "Gold-tone metal cake set with rhinestone-filled handles",
+      "alt_words": 7,
+      "width": 600,
+      "height": 600,
+      "bytes": 29660,
+      "format": "WEBP",
+      "quality": 59,
+      "sha256": "427aeb47ac9c5bdec9cc57212651101153f035ffa1882497fd8722659b208a80",
+      "displayed": true
+    }
+  ],
+  "gallery_order": [
+    "clear-faceted-handles",
+    "gold-inset-handles",
+    "gold-crossed-set",
+    "silver-heart-handles",
+    "silver-heart-tips",
+    "gold-studded-handles",
+    "silver-filled-handles",
+    "amber-filled-handles",
+    "slim-studded-handles",
+    "purple-openwork-handles",
+    "twine-wrapped-handles",
+    "gold-filled-handles"
+  ],
+  "displayed_count": 12,
+  "layout": {
+    "desktop_columns": 6,
+    "desktop_rows": 2
+  },
+  "alt_word_range": [
+    5,
+    8
+  ]
+}

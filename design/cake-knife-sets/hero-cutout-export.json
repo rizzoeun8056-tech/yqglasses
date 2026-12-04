@@ -1,0 +1,20 @@
+{
+  "source": "public/images/cake-knife-sets/amber-handle-set.webp",
+  "master": "/Users/laotie/.codex/generated_images/01a23b65-86f7-72c0-a4ed-53abf067984c/exec-3629ea06-bf20-4e26-bc08-ab1b6e46dcfc.png",
+  "file": "public/images/cake-knife-sets/amber-handle-cutout.webp",
+  "original_preserved": true,
+  "width": 600,
+  "height": 600,
+  "bytes": 29774,
+  "format": "WEBP",
+  "quality": 84,
+  "transparent_background": true,
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "alt": "Cake knife and server with amber-filled handles",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: background-extraction. Asset type: transparent-background cutout for an existing cake knife and server website hero. Edit the referenced photograph, keeping ONLY its exact two utensils: the cake knife and cake server with transparent amber-orange rhinestone-filled cylindrical handles and gold-tone end caps and connectors. Preserve their original geometry, blade/server shapes, serrations, arrangement, angle, spacing, proportions, material colors, metal reflections and fine product details. Remove the entire tabletop/background, all yellow tulips, leaves and stems, and any background cast shadows. Everything outside the two utensils must have genuine alpha transparency; preserve naturally semitransparent edge details where appropriate. Do not recreate, reshape, recolor or add a utensil. Keep both complete products inside a square canvas with comfortable transparent padding. No opaque white/gray backdrop, no fake checkerboard pixels, no added shadow, border, text or logo. Return a real transparent PNG cutout.",
+  "sha256": "0f87bfcab2b61ce89da9009fafe97e1caf26a98f51702cd40f87a12aef3fe201"
+}
