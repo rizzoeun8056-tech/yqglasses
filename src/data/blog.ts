@@ -11,6 +11,7 @@ import champagnePremiumGuide from './blog/champagne-glasses-premium-price.json';
 import scratchedCakeGuide from './blog/why-did-cake-knife-and-server-set-arrive-scratched.json';
 import bendingPreventionGuide from './blog/prevent-cake-knife-and-server-set-bending.json';
 import skilledArtisansGuide from './blog/why-skilled-artisans-matter-in-making-cake-serving-sets.json';
+import procurementPitfallsGuide from './blog/7-pitfalls-of-buying-custom-cake-knife-and-server-sets.json';
 
 export const blogCategories = [
   { id: 'champagne-glassware', label: 'Champagne Glassware' },
@@ -46,6 +47,29 @@ interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: '7-pitfalls-of-buying-custom-cake-knife-and-server-sets',
+    publishedAt: '2026-12-04T12:00:00+08:00',
+    category: 'cake-knife-set',
+    title: procurementPitfallsGuide.title,
+    description: 'Explore 7 pitfalls of buying custom cake knife and server sets with practical checks for product quality and clear branding, packaging and contract terms.',
+    seo: {
+      title: '7 Pitfalls of Buying Custom Cake Knife and Server Sets',
+      description: 'Explore 7 pitfalls of buying custom cake knife and server sets with practical checks for product quality and clear branding, packaging and contract terms.',
+      keywords: '7 pitfalls of buying custom cake knife and server sets, custom cake knife and server sets, cake serving set quality inspection, engraved cake knife sets, cake knife gift packaging',
+      primaryKeyword: '7 pitfalls of buying custom cake knife and server sets',
+    },
+    image: '/images/blog/yq-custom-cake-knife-server-set-600.webp',
+    imageWidth: 600,
+    imageHeight: 600,
+    alt: 'Silver-tone cake knife and server with sparkling handles on a dark background',
+    intro: procurementPitfallsGuide.intro,
+    sections: procurementPitfallsGuide.sections,
+    showHeroDescription: false,
+    showProductCta: false,
+    productUrl: '/cake-knife-server-sets/',
+    productLabel: 'Explore custom cake knife and server sets',
+  },
   {
     slug: 'why-skilled-artisans-matter-in-making-cake-serving-sets',
     publishedAt: '2026-12-03T12:00:00+08:00',
