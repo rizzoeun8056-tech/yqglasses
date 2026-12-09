@@ -13,6 +13,7 @@ import bendingPreventionGuide from './blog/prevent-cake-knife-and-server-set-ben
 import skilledArtisansGuide from './blog/why-skilled-artisans-matter-in-making-cake-serving-sets.json';
 import procurementPitfallsGuide from './blog/7-pitfalls-of-buying-custom-cake-knife-and-server-sets.json';
 import weddingMeaningGuide from './blog/meaning-of-wedding-cake-knife-and-server-set.json';
+import cakeKnifeCareGuide from './blog/how-to-care-for-a-handmade-custom-cake-knife-and-server-set.json';
 
 export const blogCategories = [
   { id: 'champagne-glassware', label: 'Champagne Glassware' },
@@ -48,6 +49,38 @@ interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'how-to-care-for-a-handmade-custom-cake-knife-and-server-set',
+    publishedAt: '2026-12-09T21:00:00+08:00',
+    category: 'cake-knife-set',
+    title: cakeKnifeCareGuide.title,
+    description: 'Care instructions for stainless steel, silver plate, wood and acrylic. Help venue staff prevent damage and give buyers a care card they can use.',
+    seo: {
+      title: cakeKnifeCareGuide.title,
+      description: 'Learn how to care for a handmade custom cake knife & server set. Reduce returns from tarnish and loose handles with washing and storage tips.',
+      keywords: 'how to care for a handmade custom cake knife & server set',
+      primaryKeyword: 'how to care for a handmade custom cake knife & server set',
+    },
+    image: '/images/blog/cake-knife-care/rhinestone-filled-cake-serving-set.webp',
+    imageWidth: 600,
+    imageHeight: 600,
+    alt: 'Cake knife and server with clear rhinestone-filled handles',
+    introSubtitle: cakeKnifeCareGuide.introSubtitle,
+    intro: cakeKnifeCareGuide.intro,
+    introLinkText: 'custom cake knife and server set',
+    introLinkParagraph: 1,
+    introImage: {
+      src: '/images/blog/cake-serving-set-factory.webp',
+      alt: 'Sleeved cake knives and servers on a YQ workbench',
+      width: 600,
+      height: 450,
+    },
+    sections: cakeKnifeCareGuide.sections,
+    showHeroDescription: false,
+    showProductCta: false,
+    productUrl: '/cake-knife-server-sets/',
+    productLabel: 'Explore custom cake knife and server sets',
+  },
   {
     slug: 'meaning-of-cake-knife-and-server-at-weddings',
     publishedAt: '2026-12-09T12:00:00+08:00',
