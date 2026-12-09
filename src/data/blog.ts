@@ -12,6 +12,7 @@ import scratchedCakeGuide from './blog/why-did-cake-knife-and-server-set-arrive-
 import bendingPreventionGuide from './blog/prevent-cake-knife-and-server-set-bending.json';
 import skilledArtisansGuide from './blog/why-skilled-artisans-matter-in-making-cake-serving-sets.json';
 import procurementPitfallsGuide from './blog/7-pitfalls-of-buying-custom-cake-knife-and-server-sets.json';
+import weddingMeaningGuide from './blog/meaning-of-wedding-cake-knife-and-server-set.json';
 
 export const blogCategories = [
   { id: 'champagne-glassware', label: 'Champagne Glassware' },
@@ -47,6 +48,28 @@ interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'meaning-of-cake-knife-and-server-at-weddings',
+    publishedAt: '2026-12-09T12:00:00+08:00',
+    category: 'cake-knife-set',
+    title: weddingMeaningGuide.title,
+    description: 'Learn the meaning of a cake knife and server at weddings and what buyers should confirm about materials, engraving, storage and repeat use.',
+    seo: {
+      title: 'The Meaning of a Cake Knife and Server at Weddings',
+      description: 'Learn the meaning of a cake knife and server at weddings and what buyers should confirm about materials, engraving and storage.',
+      keywords: 'meaning of a cake knife and server at weddings',
+      primaryKeyword: 'meaning of a cake knife and server at weddings',
+    },
+    image: '/images/blog/wedding-meaning/wedding-cake-knife-server-hero.webp',
+    imageWidth: 600,
+    imageHeight: 400,
+    alt: 'Personalized wedding cake knife and server set',
+    introSubtitle: weddingMeaningGuide.introSubtitle,
+    intro: weddingMeaningGuide.intro,
+    sections: weddingMeaningGuide.sections,
+    productUrl: '/cake-knife-server-sets/',
+    productLabel: 'Explore custom cake knife and server sets',
+  },
   {
     slug: '7-pitfalls-of-buying-custom-cake-knife-and-server-sets',
     publishedAt: '2026-12-04T12:00:00+08:00',
