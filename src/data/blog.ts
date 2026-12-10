@@ -27,6 +27,7 @@ interface BlogPost {
   publishedAt: string;
   category: BlogCategory;
   title: string;
+  cardTitle?: string;
   description: string;
   image?: string;
   imageWidth?: number;
@@ -34,6 +35,7 @@ interface BlogPost {
   alt?: string;
   heroImage?: string;
   heroAlt?: string;
+  cardImagePosition?: string;
   seo?: { title: string; description: string; keywords: string; primaryKeyword: string };
   intro?: string[];
   introSubtitle?: string;
@@ -54,6 +56,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-12-09T21:00:00+08:00',
     category: 'cake-knife-set',
     title: cakeKnifeCareGuide.title,
+    cardTitle: 'Care for a Handmade Cake Knife & Server Set',
     description: 'Care instructions for stainless steel, silver plate, wood and acrylic. Help venue staff prevent damage and give buyers a care card they can use.',
     seo: {
       title: cakeKnifeCareGuide.title,
@@ -97,6 +100,7 @@ export const blogPosts: BlogPost[] = [
     imageWidth: 600,
     imageHeight: 400,
     alt: 'Personalized wedding cake knife and server set',
+    cardImagePosition: '60% center',
     introSubtitle: weddingMeaningGuide.introSubtitle,
     intro: weddingMeaningGuide.intro,
     sections: weddingMeaningGuide.sections,
@@ -156,6 +160,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-11-17T12:00:00+08:00',
     category: 'cake-knife-set',
     title: bendingPreventionGuide.title,
+    cardTitle: 'How to Prevent Cake Knife and Server Set Bending',
     description: 'Prevent cake knife and server set bending during shipping and use. Explore packing tips and YQ’s successful delivery to a South African customer.',
     seo: {
       title: 'Prevent Cake Knife and Server Set Bending',
@@ -167,6 +172,7 @@ export const blogPosts: BlogPost[] = [
     imageWidth: 531,
     imageHeight: 600,
     alt: 'Side view of a cake server with a visibly bent metal working end and a clear sparkling handle',
+    cardImagePosition: 'center 15%',
     introSubtitle: bendingPreventionGuide.introSubtitle,
     intro: bendingPreventionGuide.intro,
     introLinkText: 'custom cake knife and server sets',
@@ -182,6 +188,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-11-10T12:00:00+08:00',
     category: 'cake-knife-set',
     title: scratchedCakeGuide.title,
+    cardTitle: 'Why Cake Knife and Server Sets Arrive Scratched',
     description: 'Why Did Cake Knife and Server Set Arrive Scratched? Learn the causes, how to resolve damage and ways to prevent scratches in future orders.',
     seo: {
       title: 'Why Did Cake Knife and Server Set Arrive Scratched?',
@@ -272,6 +279,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-11-04T12:00:00+08:00',
     category: 'champagne-glassware',
     title: trumpetFluteLogoGuide.title,
+    cardTitle: 'Logo Tips for Custom Trumpet Champagne Flutes',
     description: 'Plan a standout logo for Custom Trumpet Flute Champagne Glasses.',
     seo: {
       title: 'Custom Trumpet Flute Champagne Glasses Logo Dos & Don’ts',
@@ -283,6 +291,7 @@ export const blogPosts: BlogPost[] = [
     imageWidth: 480,
     imageHeight: 600,
     alt: 'Illustrative studio display of YQ GLASSES champagne flutes with decorative metal stems and logo branding',
+    cardImagePosition: 'center 32%',
     intro: trumpetFluteLogoGuide.intro,
     sections: trumpetFluteLogoGuide.sections,
     productUrl: '/trumpet-flute-champagne-glasses/',
@@ -293,6 +302,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-11-07T14:17:31+08:00',
     category: 'cake-knife-set',
     title: customWeddingQuotes.title,
+    cardTitle: 'Compare Custom Wedding Cake Knife Set Quotes',
     description: 'A practical guide to comparing custom wedding cake knife and server set quotes.',
     seo: {
       title: 'Compare Custom Wedding Cake Knife and Server Set Quotes',
@@ -315,6 +325,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-11-01T12:08:38+08:00',
     category: 'cake-knife-set',
     title: studdedQualityGuide.title,
+    cardTitle: 'Quality Checklist for Studded Cake Knife Sets',
     description: 'Inspect materials, decorative accents, performance and packaging before approving a bulk order.',
     seo: {
       title: 'Studded Cake Knife and Server Set Quality Checklist',
@@ -337,6 +348,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-11-07T16:52:50+08:00',
     category: 'cake-knife-set',
     title: materialSelectionGuide.title,
+    cardTitle: 'How to Choose Cake Knife and Server Set Materials',
     description: 'Choose cake knife and server set materials by use, market and budget. See how YQ’s hand-set rhinestones and rhinestone-filled handles shape design options.',
     seo: {
       title: 'Choose Cake Knife and Server Set Materials',
@@ -401,6 +413,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-10-29T09:38:04+08:00',
     category: 'cake-knife-set',
     title: cakeSlicingArticle.title,
+    cardTitle: 'What’s the Best Knife for Slicing Cake?',
     description: 'Choose a knife for your cake’s texture and explore matching servers and custom set options.',
     seo: {
       title: 'Best Knife for Slicing Cake: A Practical Guide',
