@@ -1,3 +1,4 @@
+import dishwasherDraft from './blog/are-cake-knife-and-server-sets-dishwasher-safe.json';
 import cakeSlicingArticle from './blog/best-knife-for-slicing-cake.json';
 import buyerGuide from './blog/cake-knife-and-server-set-guide-for-buyer.json';
 import designGuide from './blog/custom-cake-knife-and-server-set-design-guide.json';
@@ -51,6 +52,7 @@ interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  { ...dishwasherDraft, category: 'cake-knife-set' },
   {
     slug: 'how-to-care-for-a-handmade-custom-cake-knife-and-server-set',
     publishedAt: '2026-12-09T21:00:00+08:00',
