@@ -22,5 +22,6 @@
 | [五款香槟杯生产案例图](champagne-glasses/production-cases/README.md) | 5 | 金色点钻锌合金、珐琅锌合金、点钻不锈钢、灌钻亚克力、镀银锌合金杯杆 | [五款杯杆产品记录](../products/champagne-glass-production-cases.md) |
 | [钻石点缀蛋糕刀铲套装](cake-knife-server/diamond-accent-sets/README.md) | 9 | 不锈钢刀铲、表面点钻、透明手柄灌钻、礼盒与平面刀铲素材 | 用户提供；含英文 alt 文本及原图对应表 |
 | [装饰手柄蛋糕刀铲](cake-knife-server/decorative-handle-sets/README.md) | 17 张照片 + 1 张尺寸参考 | 金银色与琥珀色手柄、整套展示、手柄细节、蓝色礼盒；不记录品牌与型号 | [本地选图预览](cake-knife-server/decorative-handle-sets/index.html)，含英文 alt、用途筛选、原图对照及选图清单导出 |
+| [蛋糕刀铲产品册十款素材](cake-knife-server/ten-style-catalog/README.md) | 10 | P01–P10 原图及博客规格 WebP，含刻字、玫瑰、复古与礼盒款 | 含英文 alt、原图映射及逐款图文核对 |
 
 使用图片时以各组的来源映射、画面说明和已确认信息为准；不要把不同素材组的材质或规格合并成同一款产品的声明。

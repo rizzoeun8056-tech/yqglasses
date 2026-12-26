@@ -1,0 +1,125 @@
+{
+  "source": "WorkBuddy AI / 蛋糕刀铲十款产品册",
+  "assets": [
+    {
+      "id": "P01",
+      "label": "仿古银色花叶纹",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-905Z-15c6097a.jpg",
+      "original": "originals/p01-vintage-botanical.jpg",
+      "originalSha256": "4ff4c0dd7f58b0b57dcb22ae102357ff57efeef5e9894a78db1ca05c57007b74",
+      "file": "p01-vintage-botanical.webp",
+      "alt": "Antique-silver-tone cake knife and wide server with botanical patterns",
+      "width": 600,
+      "height": 450,
+      "bytes": 26428
+    },
+    {
+      "id": "P02",
+      "label": "繁花立体纹刻字",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-909Z-769951ba.jpg",
+      "original": "originals/p02-engraved-floral.jpg",
+      "originalSha256": "c9cd4d5a8cf9d29b971c544784df11c3695e78729acdc1b0d104097ef7adf1d2",
+      "file": "p02-engraved-floral.webp",
+      "alt": "Engraved silver-tone cake knife and server with raised floral handles",
+      "width": 600,
+      "height": 600,
+      "bytes": 28864
+    },
+    {
+      "id": "P03",
+      "label": "透明多面柄成人礼刻字",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-911Z-f3c78f4e.jpg",
+      "original": "originals/p03-faceted-quinceanera.jpg",
+      "originalSha256": "492a1522be181144e656489a83943213a5c540267e0585b68fc5e8389e61b516",
+      "file": "p03-faceted-quinceanera.webp",
+      "alt": "Serrated cake knife and server with clear faceted handles and quinceañera lettering",
+      "width": 533,
+      "height": 600,
+      "bytes": 29322
+    },
+    {
+      "id": "P04",
+      "label": "黑盒极简刻字",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-914Z-9b174746.jpg",
+      "original": "originals/p04-engraved-black-box.jpg",
+      "originalSha256": "882de416a829b054727aba00ec2c7efd9053964c5b1f31920a99f333698f4b0e",
+      "file": "p04-engraved-black-box.webp",
+      "alt": "Silver-tone cake knife and server with warm-toned engraving in a black gift box",
+      "width": 480,
+      "height": 359,
+      "bytes": 28856
+    },
+    {
+      "id": "P05",
+      "label": "银色玫瑰刀铲叉四件套",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-918Z-a4879970.jpg",
+      "original": "originals/p05-silver-rose-four-piece.jpg",
+      "originalSha256": "381665fab582ec9b246d7dd557d4332561ab32dd00ecaee3e86cf01d16cac22a",
+      "file": "p05-silver-rose-four-piece.webp",
+      "alt": "Silver-tone rose-handle cake knife, server and two matching three-tine forks",
+      "width": 600,
+      "height": 600,
+      "bytes": 29008
+    },
+    {
+      "id": "P06",
+      "label": "巴洛克镂空",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-922Z-510ec653.jpg",
+      "original": "originals/p06-baroque-openwork.jpg",
+      "originalSha256": "16673b135784f55284b644aa31888e85561c43af9e6209671c9778b856167b44",
+      "file": "p06-baroque-openwork.webp",
+      "alt": "Antique-silver-tone curved cake knife and pierced Baroque server",
+      "width": 450,
+      "height": 600,
+      "bytes": 29488
+    },
+    {
+      "id": "P07",
+      "label": "透明节段柄刻字",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-925Z-8ba35894.jpg",
+      "original": "originals/p07-clear-segmented-handle.jpg",
+      "originalSha256": "de43f91ee057fa4cdbd765400b889cdb0b3128a894dd00f51b5ce3aa7db44658",
+      "file": "p07-clear-segmented-handle.webp",
+      "alt": "Cake knife and engraved server with clear segmented handles beside a wedding cake",
+      "width": 600,
+      "height": 600,
+      "bytes": 27704
+    },
+    {
+      "id": "P08",
+      "label": "珠光白柄",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-926Z-f5539d11.jpg",
+      "original": "originals/p08-pearlescent-handle.jpg",
+      "originalSha256": "eff9aa591eccb7f5c78cb32d9fb8c3509dee314dc4442f93d656229c7556de65",
+      "file": "p08-pearlescent-handle.webp",
+      "alt": "Cake knife and server with pearlescent white handles and ornate silver-tone collars",
+      "width": 600,
+      "height": 600,
+      "bytes": 27280
+    },
+    {
+      "id": "P09",
+      "label": "金色玫瑰",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-927Z-4e08d1d3.jpg",
+      "original": "originals/p09-gold-rose.jpg",
+      "originalSha256": "cf77948a782c01c989248b5d40a31d54355feef9213fe366947fcae5543b0e45",
+      "file": "p09-gold-rose.webp",
+      "alt": "Gold-tone cake knife and server with sculpted rose-and-leaf handles",
+      "width": 440,
+      "height": 440,
+      "bytes": 29930
+    },
+    {
+      "id": "P10",
+      "label": "银／金／枪灰现代款",
+      "sourceFile": "cake-knife-products/clipboard-2026-12-26T11-09-12-928Z-27c4e25e.png",
+      "original": "originals/p10-modern-three-colour.png",
+      "originalSha256": "5c48e35d9f09f42fdb551908339e0b2b3fca7b99d071c9b5056b17719d7045ee",
+      "file": "p10-modern-three-colour.webp",
+      "alt": "Modern cake knife and server in silver, gold and gunmetal tones with a black box",
+      "width": 600,
+      "height": 600,
+      "bytes": 25156
+    }
+  ]
+}
